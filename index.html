@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🌤 Weather App</h1>
+      <p class="subtitle">Get real-time weather information</p>
+    </div>
+
+    <div class="search-section">
+      <div class="input-box">
+        <input type="text" id="city" placeholder="Enter city name..." autocomplete="off" />
+        <button id="searchBtn" class="search-btn">
+          <span class="btn-text">Search</span>
+          <span class="btn-icon">🔍</span>
+        </button>
+      </div>
+      <div class="quick-cities">
+        <span class="quick-label">Quick search:</span>
+        <button class="quick-city" data-city="London">London</button>
+        <button class="quick-city" data-city="New York">New York</button>
+        <button class="quick-city" data-city="Tokyo">Tokyo</button>
+        <button class="quick-city" data-city="Paris">Paris</button>
+      </div>
+    </div>
+
+    <div id="weatherResult" class="weather-result">
+      <div class="welcome-message">
+        <div class="weather-icon-large">🌈</div>
+        <h3>Welcome to Weather App</h3>
+        <p>Enter a city name to get started</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-spinner"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
